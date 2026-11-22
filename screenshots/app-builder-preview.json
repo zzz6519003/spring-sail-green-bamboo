@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "蜂巢点算",
+      "hasCanvas": false,
+      "bodyTextLen": 64,
+      "bodyTextHash": "4fe7936f778e63a0b79aec356b176e9c69b8969b981bd1ee3f1fffaeb0fff884",
+      "bodyTextPrefix": "灯下纸上 蜂巢点算 把一点、两点或三点放进六角格，让每条箭头上的和数刚好成立。 开始点算 选择关卡 怎么玩 已点齐 0 / 32",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "蜂巢点算",
+      "hasCanvas": false,
+      "bodyTextLen": 64,
+      "bodyTextHash": "4fe7936f778e63a0b79aec356b176e9c69b8969b981bd1ee3f1fffaeb0fff884",
+      "bodyTextPrefix": "灯下纸上 蜂巢点算 把一点、两点或三点放进六角格，让每条箭头上的和数刚好成立。 开始点算 选择关卡 怎么玩 已点齐 0 / 32",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

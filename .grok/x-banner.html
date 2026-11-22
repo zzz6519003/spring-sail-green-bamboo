@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<style>
+
+@font-face {
+  font-family: "Noto Serif SC";
+  font-style: normal;
+  font-weight: 700;
+  src: url("brand-fonts/noto-serif-sc-700.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-weight: 600;
+  src: url("brand-fonts/noto-serif.ttf") format("truetype");
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  width: 1200px; height: 264px;
+  background: #1B2430;
+  overflow: hidden;
+  font-family: "Noto Serif SC", "WenQuanYi Zen Hei", serif;
+}
+.stage { position: relative; width: 1200px; height: 264px; overflow: hidden; }
+.lamp, .vignette, .frame, .frame2 { position: absolute; pointer-events: none; }
+.frame { inset: 18px; border: 1px solid rgba(227,155,58,0.50); }
+.frame2 { inset: 24px; border: 1px solid rgba(196,85,74,0.34); }
+h1 {
+  position: absolute; margin: 0; font-weight: 700;
+  font-family: "Noto Serif SC", "WenQuanYi Zen Hei", serif;
+  color: #F6EAD3; line-height: 1; white-space: nowrap;
+  text-shadow: 0 2px 0 rgba(8,10,14,0.40), 0 0 26px rgba(227,155,58,0.18);
+  left: 56px; top: 38px; font-size: 72px; letter-spacing: 0.16em;
+}
+.rule { position: absolute; height: 2px; background: #E39B3A; left: 60px; top: 122px; width: 108px; }
+.rule i {
+  position: absolute; left: 50%; top: 50%; width: 7px; height: 7px;
+  background: #C4554A; transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.lamp {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 36% 120% at 62% 55%, rgba(227,155,58,0.20), transparent 70%),
+    radial-gradient(ellipse 22% 90% at 22% 40%, rgba(246,234,211,0.06), transparent 72%);
+}
+.vignette {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(6,9,14,0.20), transparent 28%, transparent 70%, rgba(6,9,14,0.45));
+}
+.frame { inset: 10px; }
+.frame2 { inset: 16px; }
+
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="lamp"></div>
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1200 264"><defs><filter id="paperShadow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#05070b" flood-opacity="0.42"/></filter><filter id="tileShadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="2.5" stdDeviation="1.8" flood-color="#121820" flood-opacity="0.38"/></filter></defs><rect x="586.9" y="40.8" width="249.0" height="194.5" rx="6.0" fill="#F3E6CC" stroke="#1B2430" stroke-opacity="0.16" stroke-width="1.4" filter="url(#paperShadow)"/><circle cx="602.6" cy="220.3" r="10.2" fill="none" stroke="#C4554A" stroke-width="1.36"/><circle cx="602.6" cy="220.3" r="7.8" fill="none" stroke="#C4554A" stroke-width="0.95"/><polygon points="602.6,215.0 607.2,217.6 607.2,222.9 602.6,225.6 598.0,222.9 598.0,217.6" fill="none" stroke="#C4554A" stroke-width="1.02"/><g filter="url(#tileShadow)"><polygon points="660.6,56.4 687.1,71.7 687.1,102.3 660.6,117.6 634.1,102.3 634.1,71.7" fill="#F6EAD3" stroke="#1B2430" stroke-width="1.60" stroke-linejoin="round"/><circle cx="651.8" cy="87.0" r="3.90" fill="#1C2840"/><circle cx="669.4" cy="87.0" r="3.90" fill="#1C2840"/><polygon points="719.4,56.4 745.9,71.7 745.9,102.3 719.4,117.6 692.9,102.3 692.9,71.7" fill="#F6EAD3" stroke="#1B2430" stroke-width="1.60" stroke-linejoin="round"/><circle cx="719.4" cy="87.0" r="3.90" fill="#1C2840"/><polygon points="631.1,107.4 657.6,122.7 657.6,153.3 631.1,168.6 604.6,153.3 604.6,122.7" fill="#E7F3EC" stroke="#2F9D78" stroke-width="2.20" stroke-linejoin="round"/><circle cx="622.3" cy="138.0" r="3.90" fill="#1C2840"/><circle cx="639.9" cy="138.0" r="3.90" fill="#1C2840"/><polygon points="690.0,107.4 716.5,122.7 716.5,153.3 690.0,168.6 663.5,153.3 663.5,122.7" fill="#E7F3EC" stroke="#2F9D78" stroke-width="2.20" stroke-linejoin="round"/><circle cx="690.0" cy="130.1" r="3.90" fill="#1C2840"/><circle cx="681.2" cy="142.6" r="3.90" fill="#1C2840"/><circle cx="698.8" cy="142.6" r="3.90" fill="#1C2840"/><polygon points="748.9,107.4 775.4,122.7 775.4,153.3 748.9,168.6 722.4,153.3 722.4,122.7" fill="#E7F3EC" stroke="#2F9D78" stroke-width="2.20" stroke-linejoin="round"/><circle cx="748.9" cy="138.0" r="3.90" fill="#1C2840"/><polygon points="660.6,158.4 687.1,173.7 687.1,204.3 660.6,219.6 634.1,204.3 634.1,173.7" fill="#F6EAD3" stroke="#1B2430" stroke-width="1.60" stroke-linejoin="round"/><circle cx="651.8" cy="189.0" r="3.90" fill="#1C2840"/><circle cx="669.4" cy="189.0" r="3.90" fill="#1C2840"/><polygon points="719.4,158.4 745.9,173.7 745.9,204.3 719.4,219.6 692.9,204.3 692.9,173.7" fill="#F6EAD3" stroke="#1B2430" stroke-width="1.60" stroke-linejoin="round"/><circle cx="719.4" cy="181.1" r="3.90" fill="#1C2840"/><circle cx="710.6" cy="193.6" r="3.90" fill="#1C2840"/><circle cx="728.2" cy="193.6" r="3.90" fill="#1C2840"/></g><path d="M 782.9 138.0 L 791.7 127.1 L 826.4 127.1 L 826.4 148.9 L 791.7 148.9 Z" fill="#E39B3A"/><text x="809.1" y="138.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Serif, Liberation Serif, serif" font-weight="600" font-size="13.5" fill="#1B2430">6</text></svg>
+  <div class="vignette"></div>
+  <div class="frame"></div>
+  <div class="frame2"></div>
+  <h1>蜂巢点算</h1>
+  <div class="rule"><i></i></div>
+</div>
+</body>
+</html>

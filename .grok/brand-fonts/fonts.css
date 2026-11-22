@@ -1,0 +1,19 @@
+@font-face {
+  font-family: 'Noto Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: normal;
+  src: url(https://fonts.gstatic.com/l/font?kit=ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZdlejwNUZvp_4_QkWO5aQaynWeuxm8V0b1aNdLg&skey=ff3f102bd67fc93c&v=v33) format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 600;
+  src: url(https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RcrCWv65zZRB-wdXP8t2PyMFAmhDfQRfzepfKQ&skey=37fe335b8fd815cc&v=v36) format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7RlrCWv65zZRB-wdXP8t2PyMFAmhDfQRfzepfKQ&skey=37fe335b8fd815cc&v=v36) format('truetype');
+}
